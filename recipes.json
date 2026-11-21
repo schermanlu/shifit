@@ -1,0 +1,85 @@
+{
+  "version": "1.4",
+  "updatedAt": "2026-11-21",
+  "changelog": "新增藤椒鸡丁饭、低卡虾仁豆腐煲、藜麦牛油果能量碗 3 道菜",
+  "dishes": [
+    {
+      "id": 6001,
+      "name": "藤椒鸡丁饭",
+      "emoji": "🍗",
+      "shop": "川味小馆",
+      "plat": 1,
+      "price": 28,
+      "cat": "盖饭",
+      "kcal": 680,
+      "p": 34,
+      "c": 78,
+      "f": 24,
+      "na": 980,
+      "diet": "meat",
+      "halal": true,
+      "spicy": 2,
+      "ing": [
+        "chicken",
+        "gluten"
+      ],
+      "tags": [
+        "高蛋白",
+        "川味",
+        "下饭"
+      ],
+      "bg": "linear-gradient(135deg,#FFE0B2,#FFB74D)"
+    },
+    {
+      "id": 6002,
+      "name": "低卡虾仁豆腐煲",
+      "emoji": "🍲",
+      "shop": "轻食厨房",
+      "plat": 2,
+      "price": 32,
+      "cat": "汤粥",
+      "kcal": 340,
+      "p": 36,
+      "c": 18,
+      "f": 12,
+      "na": 520,
+      "diet": "meat",
+      "halal": true,
+      "spicy": 0,
+      "ing": [
+        "seafood",
+        "soy"
+      ],
+      "tags": [
+        "高蛋白",
+        "低卡",
+        "清淡"
+      ],
+      "bg": "linear-gradient(135deg,#D6EAF8,#AED6F1)"
+    },
+    {
+      "id": 6003,
+      "name": "藜麦牛油果能量碗",
+      "emoji": "🥗",
+      "shop": "Green Bowl",
+      "plat": 1,
+      "price": 38,
+      "cat": "轻食沙拉",
+      "kcal": 520,
+      "p": 22,
+      "c": 58,
+      "f": 22,
+      "na": 380,
+      "diet": "vegan",
+      "halal": true,
+      "spicy": 0,
+      "ing": [],
+      "tags": [
+        "纯素",
+        "优质脂肪",
+        "饱腹"
+      ],
+      "bg": "linear-gradient(135deg,#E8F5C8,#C8E6A0)"
+    }
+  ]
+}

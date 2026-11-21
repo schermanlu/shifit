@@ -1,0 +1,16 @@
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 构建临时产物
+*.apk.idsig
+build/
+*.class
+*.dex
+
+# Python 缓存
+__pycache__/
+*.pyc
