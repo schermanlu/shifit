@@ -1,3 +1,4 @@
 dish-images-all/**/*.jpg filter=lfs diff=lfs merge=lfs -text
 dish-images-all/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
 dish-images-all/**/*.png filter=lfs diff=lfs merge=lfs -text
+食Fit-完整交付包-v3.2.zip filter=lfs diff=lfs merge=lfs -text

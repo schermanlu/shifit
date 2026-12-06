@@ -27,6 +27,8 @@ dish-images-train-v4/
 # 历史交付包 / 源码归档 / 旧 APK（体积大且可重新生成）
 食Fit-完整交付包-*/
 食Fit-完整交付包-*.zip
+# v3.2 为最新交付包，用 Git LFS 单独同步（见 .gitattributes）
+!食Fit-完整交付包-v3.2.zip
 食Fit-完整交付包-*-清单.txt
 食Fit-源码-v*.tar.gz
 食Fit-智能外卖推荐-源码v*.zip
