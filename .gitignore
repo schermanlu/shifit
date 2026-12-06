@@ -13,9 +13,10 @@ build/
 __pycache__/
 *.pyc
 
-# 训练图片数据集（体积大，不同步 GitHub；采集脚本已含，可复现）
+# 训练图片数据集
+# dish-images-all/ 是去重后的最终训练集 3348 张，用 Git LFS 同步（见 .gitattributes）
+# 以下目录均为 all 的子集或硬链接视图，不重复同步
 dish-images/
-dish-images-all/
 dish-images-dianping/
 dish-images-finetune/
 dish-images-social/

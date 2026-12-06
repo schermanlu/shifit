@@ -1,0 +1,592 @@
+[
+  {
+    "dir": "000_麻婆豆腐",
+    "name": "麻婆豆腐",
+    "total": 74,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 52
+    }
+  },
+  {
+    "dir": "001_家常豆腐",
+    "name": "家常豆腐",
+    "total": 57,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-tail": 35
+    }
+  },
+  {
+    "dir": "005_酸辣土豆丝",
+    "name": "酸辣土豆丝",
+    "total": 20,
+    "by_source": {
+      "dish-images": 20,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "009_地三鲜",
+    "name": "地三鲜",
+    "total": 44,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-tail": 23
+    }
+  },
+  {
+    "dir": "010_薯条",
+    "name": "薯条",
+    "total": 73,
+    "by_source": {
+      "dish-images": 13,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "011_鱼香茄子",
+    "name": "鱼香茄子",
+    "total": 12,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "035_拔丝山药",
+    "name": "拔丝山药",
+    "total": 2,
+    "by_source": {
+      "dish-images": 2,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "037_干煸豆角",
+    "name": "干煸豆角",
+    "total": 12,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "050_西红柿炒鸡蛋",
+    "name": "西红柿炒鸡蛋",
+    "total": 15,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 3
+    }
+  },
+  {
+    "dir": "058_糖醋排骨",
+    "name": "糖醋排骨",
+    "total": 81,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "060_可乐鸡翅",
+    "name": "可乐鸡翅",
+    "total": 22,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "063_口水鸡",
+    "name": "口水鸡",
+    "total": 12,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "064_烤鸭烧鹅",
+    "name": "烤鸭烧鹅",
+    "total": 12,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "065_白斩鸡",
+    "name": "白斩鸡",
+    "total": 66,
+    "by_source": {
+      "dish-images": 16,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "066_大盘鸡",
+    "name": "大盘鸡",
+    "total": 72,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "068_黄焖鸡",
+    "name": "黄焖鸡",
+    "total": 75,
+    "by_source": {
+      "dish-images": 15,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "070_辣子鸡",
+    "name": "辣子鸡",
+    "total": 82,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "071_宫保鸡丁",
+    "name": "宫保鸡丁",
+    "total": 73,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-dianping": 52
+    }
+  },
+  {
+    "dir": "072_三杯鸡",
+    "name": "三杯鸡",
+    "total": 32,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 20
+    }
+  },
+  {
+    "dir": "074_炸鸡腿",
+    "name": "炸鸡腿",
+    "total": 72,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "077_红烧肉",
+    "name": "红烧肉",
+    "total": 81,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "078_红烧牛肉",
+    "name": "红烧牛肉",
+    "total": 12,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "079_酱牛肉",
+    "name": "酱牛肉",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "084_回锅肉",
+    "name": "回锅肉",
+    "total": 82,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "086_水煮肉片",
+    "name": "水煮肉片",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "087_糖醋里脊",
+    "name": "糖醋里脊",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "089_锅包肉",
+    "name": "锅包肉",
+    "total": 71,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "096_青椒肉丝",
+    "name": "青椒肉丝",
+    "total": 20,
+    "by_source": {
+      "dish-images": 20,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "097_鱼香肉丝",
+    "name": "鱼香肉丝",
+    "total": 82,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "101_蚂蚁上树",
+    "name": "蚂蚁上树",
+    "total": 51,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 39
+    }
+  },
+  {
+    "dir": "102_孜然羊肉",
+    "name": "孜然羊肉",
+    "total": 40,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 28
+    }
+  },
+  {
+    "dir": "105_红烧狮子头",
+    "name": "红烧狮子头",
+    "total": 26,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 14
+    }
+  },
+  {
+    "dir": "106_酸菜鱼",
+    "name": "酸菜鱼",
+    "total": 82,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "107_烤鱼",
+    "name": "烤鱼",
+    "total": 20,
+    "by_source": {
+      "dish-images": 13,
+      "dish-images-social": 0,
+      "dish-images-tail": 7
+    }
+  },
+  {
+    "dir": "110_红烧带鱼",
+    "name": "红烧带鱼",
+    "total": 38,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 26
+    }
+  },
+  {
+    "dir": "111_剁椒鱼头",
+    "name": "剁椒鱼头",
+    "total": 81,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "112_水煮鱼",
+    "name": "水煮鱼",
+    "total": 118,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 59
+    }
+  },
+  {
+    "dir": "113_清蒸鲈鱼",
+    "name": "清蒸鲈鱼",
+    "total": 41,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-tail": 20
+    }
+  },
+  {
+    "dir": "116_油焖大虾",
+    "name": "油焖大虾",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "117_香辣虾",
+    "name": "香辣虾",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "130_扬州炒饭",
+    "name": "扬州炒饭",
+    "total": 80,
+    "by_source": {
+      "dish-images": 20,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "132_小笼汤包",
+    "name": "小笼汤包",
+    "total": 50,
+    "by_source": {
+      "dish-images": 0,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "141_肉夹馍",
+    "name": "肉夹馍",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "144_馒头",
+    "name": "馒头",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "145_包子",
+    "name": "包子",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "147_披萨",
+    "name": "披萨",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "148_油条",
+    "name": "油条",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "149_炸酱面",
+    "name": "炸酱面",
+    "total": 81,
+    "by_source": {
+      "dish-images": 21,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "155_凉皮",
+    "name": "凉皮",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "156_担担面",
+    "name": "担担面",
+    "total": 82,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "158_炒面",
+    "name": "炒面",
+    "total": 68,
+    "by_source": {
+      "dish-images": 18,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "159_饺子",
+    "name": "饺子",
+    "total": 118,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 58
+    }
+  },
+  {
+    "dir": "161_红烧牛肉面",
+    "name": "红烧牛肉面",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "165_煎饺",
+    "name": "煎饺",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "166_汤圆",
+    "name": "汤圆",
+    "total": 62,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 50
+    }
+  },
+  {
+    "dir": "172_米饭",
+    "name": "米饭",
+    "total": 12,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-tail": 0
+    }
+  },
+  {
+    "dir": "183_紫菜蛋花汤",
+    "name": "紫菜蛋花汤",
+    "total": 51,
+    "by_source": {
+      "dish-images": 22,
+      "dish-images-social": 0,
+      "dish-images-tail": 29
+    }
+  },
+  {
+    "dir": "192_夫妻肺片",
+    "name": "夫妻肺片",
+    "total": 72,
+    "by_source": {
+      "dish-images": 12,
+      "dish-images-social": 0,
+      "dish-images-dianping": 60
+    }
+  },
+  {
+    "dir": "193_麻辣香锅",
+    "name": "麻辣香锅",
+    "total": 43,
+    "by_source": {
+      "dish-images": 20,
+      "dish-images-social": 0,
+      "dish-images-tail": 23
+    }
+  }
+]
