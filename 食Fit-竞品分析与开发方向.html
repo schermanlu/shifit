@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>食Fit · 竞品分析与开发方向</title>
+<style>
+:root{
+  --bg:#f5f8f5; --card:#ffffff; --ink:#182a20; --muted:#64776a;
+  --accent:#2e7d52; --accent-d:#1f5d3b; --accent-l:#eaf4ed;
+  --line:#dce8df; --warn:#b45309; --warn-l:#fdf3e4;
+  --blue:#2563a8; --blue-l:#eaf1f9; --purple:#6d4aa8; --purple-l:#f1ebfa;
+  --red:#b23b3b; --red-l:#fbecec;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px 80px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#1f5d3b,#2e7d52 55%,#3f9a68);color:#fff;padding:54px 0 46px;margin-bottom:34px}
+.hero .wrap{padding-bottom:0}
+.kicker{display:inline-block;font-size:12px;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:5px 12px;border-radius:20px;margin-bottom:16px}
+.hero h1{font-size:34px;line-height:1.3;margin:0 0 12px;font-weight:750;letter-spacing:-.5px}
+.hero p{margin:0;font-size:15px;opacity:.9;max-width:760px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.meta span{font-size:12px;background:rgba(255,255,255,.14);padding:5px 11px;border-radius:6px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);margin:-34px 0 34px;border-radius:0}
+.nav .wrap{padding:0 22px;display:flex;gap:4px;overflow-x:auto}
+.nav a{white-space:nowrap;font-size:13px;color:var(--muted);text-decoration:none;padding:13px 12px;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* Section */
+section{margin:0 0 46px;scroll-margin-top:70px}
+h2{font-size:23px;margin:0 0 6px;letter-spacing:-.3px;display:flex;align-items:center;gap:11px}
+h2 .no{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  background:var(--accent);color:#fff;border-radius:8px;font-size:14px;font-weight:700;flex:none}
+.sub{color:var(--muted);font-size:14px;margin:0 0 22px;padding-left:41px}
+h3{font-size:16px;margin:26px 0 10px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;
+  box-shadow:0 1px 3px rgba(30,70,45,.04)}
+.card+.card{margin-top:16px}
+
+/* Exec summary */
+.exec{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.exec .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;position:relative;overflow:hidden}
+.exec .item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.exec .item:nth-child(2)::before{background:var(--blue)}
+.exec .item:nth-child(3)::before{background:var(--purple)}
+.exec .item b{display:block;font-size:15px;margin-bottom:8px}
+.exec .item p{font-size:13px;color:var(--muted);margin:0}
+
+/* Table */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:760px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f0f6f1;color:var(--accent-d);font-size:12px;font-weight:700;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbfdfb}
+td.name{font-weight:700;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:600}
+.t-green{background:var(--accent-l);color:var(--accent-d)}
+.t-blue{background:var(--blue-l);color:var(--blue)}
+.t-purple{background:var(--purple-l);color:var(--purple)}
+.t-red{background:var(--red-l);color:var(--red)}
+.t-warn{background:var(--warn-l);color:var(--warn)}
+.good{color:var(--accent);font-weight:600}
+.bad{color:var(--red)}
+
+/* Insight */
+.insights{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.insight{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:17px 18px}
+.insight b{font-size:14px;display:block;margin-bottom:6px}
+.insight p{margin:0;font-size:13px;color:var(--muted)}
+.insight .num{color:var(--accent);font-size:12px;font-weight:800;margin-right:6px}
+
+/* SWOT */
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.swot .q{border-radius:14px;padding:18px 20px;border:1px solid var(--line)}
+.swot .q.s{background:var(--accent-l);border-color:#c6e3d0}
+.swot .q.w{background:var(--red-l);border-color:#f0d2d2}
+.swot .q.o{background:var(--blue-l);border-color:#cbdff0}
+.swot .q.t{background:var(--warn-l);border-color:#f2ddb8}
+.swot h4{margin:0 0 10px;font-size:15px}
+.swot .q.s h4{color:var(--accent-d)} .swot .q.w h4{color:var(--red)}
+.swot .q.o h4{color:var(--blue)} .swot .q.t h4{color:var(--warn)}
+.swot ul{margin:0;padding-left:18px;font-size:13px}
+.swot li{margin:5px 0}
+
+/* Positioning */
+.pos{background:linear-gradient(135deg,#f0f8f2,#e8f2f5);border:1px solid #cfe4d5;border-radius:14px;padding:26px}
+.pos .quote{font-size:19px;font-weight:700;line-height:1.5;color:var(--accent-d);margin:0 0 16px;padding-left:16px;border-left:4px solid var(--accent)}
+.anchors{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.anchor{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;text-align:center}
+.anchor b{display:block;font-size:13px;color:var(--accent-d);margin-bottom:4px}
+.anchor span{font-size:12px;color:var(--muted)}
+
+/* Roadmap */
+.road{position:relative;padding-left:34px}
+.road::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.phase{position:relative;margin-bottom:18px}
+.phase::before{content:"";position:absolute;left:-28px;top:22px;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent)}
+.phase .head{display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap}
+.phase .ver{font-size:12px;font-weight:800;color:#fff;background:var(--accent);padding:3px 9px;border-radius:6px}
+.phase .ttl{font-size:16px;font-weight:700}
+.phase .goal{font-size:12px;color:var(--muted)}
+.phase ul{margin:0;padding-left:20px;font-size:13px}
+.phase li{margin:4px 0}
+
+/* Matrix */
+.matrix{display:grid;grid-template-columns:80px 1fr 1fr;grid-template-rows:28px 1fr 1fr;gap:6px;height:360px}
+.mx-axis{display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted);font-weight:700}
+.mx-y{writing-mode:vertical-rl;transform:rotate(180deg)}
+.mx-cell{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;display:flex;flex-direction:column;gap:7px}
+.mx-cell.hi-hi{background:#e9f6ed;border-color:#bfe0c9}
+.mx-cell.lo-hi{background:#f0f6f1}
+.mx-cell.hi-lo{background:#faf8f1}
+.mx-cell.lo-lo{background:#f7f8f7}
+.mx-item{font-size:12px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:6px;padding:6px 9px;line-height:1.4}
+.mx-item span{color:var(--muted);font-size:11px}
+
+/* Risk */
+.risk{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.risk .r{border:1px solid var(--line);border-radius:10px;padding:15px 17px;background:#fff}
+.risk .r b{font-size:13px;color:var(--warn);display:block;margin-bottom:5px}
+.risk .r p{margin:0;font-size:13px;color:var(--muted)}
+
+.note{font-size:12px;color:var(--muted);background:#f0f4f0;border-radius:8px;padding:12px 15px;margin-top:18px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding-top:30px;border-top:1px solid var(--line)}
+
+@media(max-width:820px){
+  .exec,.insights,.swot,.risk{grid-template-columns:1fr}
+  .anchors{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:27px}
+  .sub{padding-left:0}
+  .matrix{grid-template-columns:54px 1fr 1fr;height:auto}
+  .mx-cell{min-height:150px}
+}
+@media print{.nav{display:none}.hero{background:#1f5d3b !important;-webkit-print-color-adjust:exact}body{background:#fff}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Product Research · 2026.11</div>
+    <h1>食Fit · 竞品分析与开发方向</h1>
+    <p>从「点餐前的健康决策」这一独特时刻出发，对标国内外 15+ 款饮食/减脂/营养应用，明确食Fit 的差异化定位与四阶段开发路线。</p>
+    <div class="meta">
+      <span>调研时间：2026 年 11 月 21 日</span>
+      <span>当前版本：v1.5.2</span>
+      <span>形态：本地优先 H5 + Android APK</span>
+    </div>
+  </div>
+</div>
+
+<div class="nav"><div class="wrap">
+  <a href="#summary">核心结论</a><a href="#landscape">竞品全景</a><a href="#trends">趋势洞察</a>
+  <a href="#swot">SWOT</a><a href="#position">定位</a><a href="#roadmap">开发路线</a>
+  <a href="#matrix">优先级</a><a href="#risk">风险</a>
+</div></div>
+
+<div class="wrap">
+
+<!-- 1 核心结论 -->
+<section id="summary">
+  <h2><span class="no">1</span>核心结论</h2>
+  <p class="sub">一句话：食Fit 不应该去和大厂拼「下单闭环」，也不该和记录工具拼「食物库规模」，而应牢牢占据「点餐前 30 秒的健康决策助手」这个尚未被认真服务的位置。</p>
+  <div class="exec">
+    <div class="item">
+      <b>市场在爆发，但同质化严重</b>
+      <p>2025 年中国体重管理市场规模突破 3260 亿元，2020–2024 年复合增速 15.8%；政策端《体重管理年活动实施方案》明确推动 AI 个性化营养干预。但绝大多数产品都在做同一件事：记录吃了什么，然后给一个数字。</p>
+    </div>
+    <div class="item">
+      <b>竞品普遍缺「决策前置」</b>
+      <p>薄荷/Keep/MyFitnessPal 是「吃后记账」，Cal AI/Foodvisor 是「拍完估算」，美团 Mia 虽有推荐+下单闭环，但绑定平台账号与云端处理。点外卖前「这一顿到底选哪个」的时刻，仍是空白。</p>
+    </div>
+    <div class="item">
+      <b>食Fit 的独特性是真实存在的</b>
+      <p>本地离线、图片不上传、无需注册、无订阅，加上城市口味 / 辣度 / 预算 / 忌口 / 健身目标这套高度本土化的决策维度——这正好是海外工具和平台型产品都做不好的交叉点。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 竞品全景 -->
+<section id="landscape">
+  <h2><span class="no">2</span>竞品全景对比</h2>
+  <p class="sub">按产品形态分为五类。准确率为第三方评测 / 公开宣称数据，口径不一，仅作量级参考。</p>
+
+  <h3>2.1 记录账本型 — 拼数据库与长期追踪</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>产品</th><th>核心优势</th><th>关键短板</th><th>数据规模</th><th>价格</th></tr></thead>
+    <tbody>
+      <tr><td class="name">MyFitnessPal</td><td>食物库最全，设备集成最广，品牌认知第一</td><td class="bad">中餐 / 混合菜需自行判断；用户生成条目质量参差；条码扫码付费墙</td><td>1400 万+</td><td>Premium 约 $80/年</td></tr>
+      <tr><td class="name">Cronometer</td><td>实验室校验数据，覆盖 84+ 营养素，精准度最高</td><td>偏专业用户；AI 拍照 2025 年才加入；中餐覆盖弱</td><td>精 curated</td><td>免费 + 订阅</td></tr>
+      <tr><td class="name">MacroFactor</td><td>自适应算法，按实际摄入与体重推断真实消耗</td><td>学习曲线陡；不告诉用户「下一顿吃什么」</td><td>中等</td><td>约 $12/月</td></tr>
+      <tr><td class="name">薄荷健康</td><td class="good">中国食物库最强，热量查询心智强，AI 相机 + 体重管理闭环</td><td>偏普通减重与查热量，训练饮食与宏量营养管理不是主线</td><td>160 万+（宣称全球 500 万+）</td><td>免费 + 订阅</td></tr>
+      <tr><td class="name">Keep</td><td>运动课程与跟练生态最强，已宣布 All in AI</td><td>饮食记录不是主线，对宏量营养承接弱</td><td>附属能力</td><td>免费 + 订阅</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>2.2 AI 拍照识别型 — 拼速度与「诚实度」</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>产品</th><th>形态</th><th>准确率参考</th><th>差异化</th><th>短板</th></tr></thead>
+    <tbody>
+      <tr><td class="name">Cal AI</td><td>原生 App，拍照 + 条码</td><td>独立测试约 20% 热量低估</td><td> onboarding 快，TikTok 爆款</td><td class="bad">只给单一精确数字，不提示不确定性；餐厅食物过度自信</td></tr>
+      <tr><td class="name">Foodvisor</td><td>拍照 + 教练 + 菜谱</td><td>约 ±11.2% MAPE</td><td>有教练层与数据库兜底，欧盟 GDPR 合规</td><td>模型自 2024 未更新；分层菜识别不稳</td></tr>
+      <tr><td class="name">SnapCalorie</td><td>单图估算</td><td>约 16% 平均误差（CVPR 论文，5000 道菜称重集）</td><td>前 Google Vision 团队，学术背书</td><td>云端处理；用户基小，纠错反馈少</td></tr>
+      <tr><td class="name">Welling AI / PlateLens</td><td>分解餐盘 + 追问澄清</td><td>宣称 ±1%（口径存疑，需谨慎）</td><td class="good">把餐盘拆成单个食物分别估算，模糊时主动问一句</td><td>新玩家，规模与生态未验证</td></tr>
+      <tr><td class="name">ProteinLook</td><td>免费 PWA（网页）</td><td>10 餐中 9 餐落在称重参考区间</td><td class="good">显示热量区间而非单点；对话式纠错（"只要一半""不要油"）</td><td>无条码、无健康 App 同步</td></tr>
+      <tr><td class="name">Bento Bunny</td><td>端侧 AI（iOS 26 Foundation Models）</td><td>—</td><td class="good">照片不离手机，主打隐私；覆盖少数族裔与家常菜</td><td>仅新系统；生态早期</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>2.3 平台闭环型 — 大厂入局，最值得警惕</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>产品</th><th>核心能力</th><th>闭环优势</th><th>数据表现</th><th>对食Fit 的威胁</th></tr></thead>
+    <tbody>
+      <tr><td class="name">美团 Mia</td><td>自动同步外卖订单 → AI 识别营养 → 热量账本 → 推荐搭配 → 对话内直接下单配送；4 个 AI 伙伴（饮食/健身/睡眠/情绪）</td><td class="good">「推荐—下单—配送」闭环，其他产品无法复制</td><td>使用者复购率 +47%，28% 改变原有消费习惯</td><td class="bad">高：同为「外卖党减脂」定位，且资金、数据、履约能力全面领先</td></tr>
+      <tr><td class="name">饿了么 · 食极星</td><td>从食材、新鲜度、营养保留、烹饪方式、调味品用量等维度透明化餐品信息</td><td>标准评价体系，帮用户筛选</td><td>—</td><td>中： Nutrition 标签数据若开放，可成为上游数据源</td></tr>
+      <tr><td class="name">蚂蚁阿福</td><td>健康科普、医保问答、健康档案、减重专区</td><td>流量与支付入口</td><td>—</td><td>低：定位偏综合健康管理</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>2.4 教练/行为干预型 — 拼留存</h3>
+  <div class="card" style="font-size:13px">
+    <b>Noom</b>（CBT 认知行为疗法 + 真人教练，约 $70/月，临床文献扎实但用户吐槽加载慢、客服难联系）、<b>Welling / Fitia</b>（对话式 AI 营养教练）代表另一条路线：<b>不比谁算得准，而比谁能让人坚持下去</b>。这正是纯工具类产品留存弱的根源，也是食Fit 后续必须补的一课——但不必做重社区，轻量打卡即可。
+  </div>
+</section>
+
+<!-- 3 趋势 -->
+<section id="trends">
+  <h2><span class="no">3</span>六个关键趋势洞察</h2>
+  <p class="sub">从竞品的成败中提炼出的、直接影响食Fit 决策的判断。</p>
+  <div class="insights">
+    <div class="insight"><b><span class="num">01</span>拍照识别的准确率有物理天花板</b><p>油、酱料、份量深度是相机看不到的信息。最好的产品不是"猜得更准"，而是像 ProteinLook / Welling 那样：<b>给出区间、主动追问、支持快速纠错</b>。</p></div>
+    <div class="insight"><b><span class="num">02</span>行业正从「记录已吃」转向「决策未吃」</b><p>美团 Mia 的本质不是更好的记账工具，而是把营养建议前置到点餐那一刻。这个方向被验证有商业价值，但大厂方案绑定平台、账号与云端。</p></div>
+    <div class="insight"><b><span class="num">03</span>本地 / 端侧处理成为隐私卖点</b><p>Bento Bunny 用 iOS 端侧模型主打"照片不离手机"。食Fit 的 OCR 已经在本地跑、图片不上传——这是一个可以明确讲出来的优势，而不是隐藏的实现细节。</p></div>
+    <div class="insight"><b><span class="num">04</span>中餐 / 外卖混合菜是公认痛点</b><p>连 MFP 这样的巨头都被评价"中餐混合菜需自己判断"，国内应用则在宏量营养管理上偏弱。本土化菜品库 + 本土调味维度，是食Fit 可以持续加深的护城河。</p></div>
+    <div class="insight"><b><span class="num">05</span>政策 + 市场双驱动，赛道确定性高</b><p>2025 年体重管理市场 3260 亿元、CAGR 15.8%，国家《体重管理年活动实施方案》明确支持 AI 个性化营养。这不是短期风口。</p></div>
+    <div class="insight"><b><span class="num">06</span>纯工具留存弱，激励决定长期活跃</b><p>横评反复指出"长期坚持成本高"。轻量打卡、连续达成奖励、周报趋势，比堆功能更能留住用户——但要避免做成社区负担。</p></div>
+  </div>
+</section>
+
+<!-- 4 SWOT -->
+<section id="swot">
+  <h2><span class="no">4</span>食Fit SWOT</h2>
+  <p class="sub">基于当前 v1.5.2 实际能力的客观评估。</p>
+  <div class="swot">
+    <div class="q s"><h4>S · 优势</h4><ul>
+      <li>本地离线运行，图片不上传，隐私友好</li>
+      <li>零注册、零订阅、无广告，打开即用</li>
+      <li>决策维度本土化：城市口味 / 辣度 / 预算 / 忌口 / 目标</li>
+      <li>外卖 + 自炊双场景 + 快手菜 + 周计划，决策链条完整</li>
+      <li>已有营养交叉校验、今日摄入、周报的数据闭环雏形</li>
+      <li>已交付 APK / 在线页 / 源码包，多渠道分发基础</li>
+    </ul></div>
+    <div class="q w"><h4>W · 劣势</h4><ul>
+      <li>菜品库约 1500 道，与百万级食物库差距悬殊</li>
+      <li>仅菜单文字 OCR，无菜品照片的视觉识别</li>
+      <li>无下单 / 履约闭环，无账号体系，无跨设备同步</li>
+      <li>无激励与教练层，长期留存机制薄弱</li>
+      <li>Android 依赖手工打包，分发与更新触达成本高</li>
+      <li>营养数据来自公开数据集，缺份量与不确定度表达</li>
+    </ul></div>
+    <div class="q o"><h4>O · 机会</h4><ul>
+      <li>「点餐前决策」时刻尚无强势产品占领</li>
+      <li>大厂方案绑定平台账号，独立、离线工具存在空位</li>
+      <li>端侧 AI 成熟，轻量本地菜品识别成为可能</li>
+      <li>政策与市场规模双增长，健康饮食需求持续扩大</li>
+      <li>饿了么「食极星」等营养标签数据可能成为上游数据源</li>
+      <li>PWA / 小程序可大幅降低分发门槛</li>
+    </ul></div>
+    <div class="q t"><h4>T · 威胁</h4><ul>
+      <li>美团 Mia 直接命中「外卖党减脂」定位，且闭环完整</li>
+      <li>薄荷健康等国民级应用食物库与用户基数碾压</li>
+      <li>AI 拍照识别体验快速进步，用户预期被拉高</li>
+      <li>营养建议的合规边界需谨慎，不能替代医疗意见</li>
+      <li>用户换机 / 清缓存导致 localStorage 数据丢失</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- 5 定位 -->
+<section id="position">
+  <h2><span class="no">5</span>战略定位</h2>
+  <p class="sub">从"又一个饮食记录 App"重新定义为"点餐前的决策过滤器"。</p>
+  <div class="pos">
+    <p class="quote">食Fit，是你在打开外卖软件之前、花 30 秒决定「这一顿吃什么」的本地健康决策助手。</p>
+    <div style="font-size:13px;color:var(--muted)">
+      别人服务的是<b>吃完之后</b>（记账、分析、复盘），食Fit 服务的是<b>点单之前</b>（筛选、推荐、搭配）。
+      不做平台、不做账号、不做云；用足够本土化的维度，让每次选择都更贴近自己的身体和钱包。
+    </div>
+    <div class="anchors">
+      <div class="anchor"><b>决策前置</b><span>点单前 30 秒，而非饭后记账</span></div>
+      <div class="anchor"><b>本地优先</b><span>离线可用，图片不上传</span></div>
+      <div class="anchor"><b>本土维度</b><span>城市口味 / 辣度 / 预算</span></div>
+      <div class="anchor"><b>零门槛</b><span>免注册、免订阅、免广告</span></div>
+    </div>
+  </div>
+  <div class="note"><b>目标用户画像：</b>一二线城市 22–38 岁、高频点外卖、有明确减脂/增肌/控糖目标、在意热量与蛋白质但不愿花时间逐餐记账、对隐私敏感的白领与健身人群。</div>
+</section>
+
+<!-- 6 路线 -->
+<section id="roadmap">
+  <h2><span class="no">6</span>开发路线图</h2>
+  <p class="sub">四阶段递进：先让数据可信，再补视觉识别，然后深化场景闭环，最后解决分发与留存。</p>
+  <div class="road">
+    <div class="phase">
+      <div class="head"><span class="ver">v1.6</span><span class="ttl">数据可信度</span><span class="goal">目标：从"有数据"到"敢信数据"</span></div>
+      <ul>
+        <li>菜品库从 1500 扩到 <b>3000–5000 道</b>，优先补常见中餐与连锁外卖菜，标注数据来源与置信度</li>
+        <li>引入<b>份量与营养区间</b>（如"约 550–700 千卡"），替代单一精确数字，避免过度自信</li>
+        <li>OCR 结果增加"识别不确定"提示与<b>一键纠错</b>，纠正结果写入 customDishes 持久化</li>
+        <li>烹饪油与酱料等隐性热量单独标注，与竞品的"诚实区间"思路对齐</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <div class="head"><span class="ver">v1.7</span><span class="ttl">看图识菜</span><span class="goal">目标：补上唯一的识别短板</span></div>
+      <ul>
+        <li>限定 <b>50–100 道高频菜</b>的轻量本地分类模型（TFLite / ONNX），离线识别菜品照片</li>
+        <li>识别结果定位为<b>候选确认</b>而非最终结论：弹出 2–3 个候选让用户选，再进入营养分析</li>
+        <li>保留菜单 OCR，形成"拍菜单读文字 + 拍菜品认图像"双通道</li>
+        <li>模型体积控制在 10–20 MB，按需下载，不强制打包进 APK</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <div class="head"><span class="ver">v1.8</span><span class="ttl">场景化决策</span><span class="goal">目标：把工具变成习惯</span></div>
+      <ul>
+        <li>场景模板：工作日午餐 / 加班夜宵 / 聚餐 / 增肌加餐，一键切换决策参数</li>
+        <li><b>周计划 ↔ 今日摄入联动</b>：自动提示"今天还差 25g 蛋白质，晚餐建议选…"</li>
+        <li>自炊模式增加<b>购物清单</b>与食材复用，减少每周重复采购</li>
+        <li>轻量激励：连续达标打卡、周报趋势图、成就徽章（不做社区）</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <div class="head"><span class="ver">v2.0</span><span class="ttl">生态与分发</span><span class="goal">目标：让更多人用得上、留得下</span></div>
+      <ul>
+        <li>推出 <b>PWA / 小程序</b>版本，解决 APK 分发与更新触达难题</li>
+        <li>可选接入体重 / 运动数据（手动录入或健康 App），让推荐随身体变化调整</li>
+        <li>数据导出与备份，避免换机 / 清缓存导致 localStorage 丢失</li>
+        <li>明确隐私叙事：本地处理、图片不上传、无账号、无追踪</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7 优先级 -->
+<section id="matrix">
+  <h2><span class="no">7</span>优先级矩阵</h2>
+  <p class="sub">按"对差异化的重要性 × 实现成本"排序，优先做左上角。</p>
+  <div class="matrix">
+    <div class="mx-axis"></div>
+    <div class="mx-axis">实现成本 低 → 高</div>
+    <div class="mx-axis">影<br>响<br>力<br>高<br>→<br>低</div>
+    <div class="mx-cell hi-hi">
+      <div class="mx-item">菜品库扩容 + 数据来源标注 <span>差异化根基</span></div>
+      <div class="mx-item">OCR 纠错与自定义菜品持久化 <span>立即能做</span></div>
+      <div class="mx-item">营养区间 + 隐性热量提示 <span>可信度关键</span></div>
+      <div class="mx-item">隐私叙事外化 <span>几乎零成本</span></div>
+    </div>
+    <div class="mx-cell lo-hi">
+      <div class="mx-item">本地轻量菜品识别模型 <span>v1.7 核心</span></div>
+      <div class="mx-item">PWA / 小程序版本 <span>解决分发</span></div>
+      <div class="mx-item">数据备份与导出 <span>防丢失</span></div>
+    </div>
+    <div class="mx-cell hi-lo">
+      <div class="mx-item">场景模板一键切换 <span>体验提升明显</span></div>
+      <div class="mx-item">周计划 ↔ 今日摄入联动 <span>已有雏形</span></div>
+      <div class="mx-item">轻量打卡与周报趋势 <span>留存基础</span></div>
+    </div>
+    <div class="mx-cell lo-lo">
+      <div class="mx-item">下单 / 履约闭环 <span>不建议自研</span></div>
+      <div class="mx-item">重社区与真人教练 <span>成本高、不聚焦</span></div>
+      <div class="mx-item">跨设备账号同步 <span>与零门槛冲突</span></div>
+    </div>
+  </div>
+  <div class="note"><b>建议节奏：</b>先做左上角四项（1–2 周可见效），同时启动 v1.7 模型预研；右下角三项明确不做，保持"独立、离线、零门槛"的定位一致性。</div>
+</section>
+
+<!-- 8 风险 -->
+<section id="risk">
+  <h2><span class="no">8</span>风险与边界</h2>
+  <p class="sub">需要在推进中持续守住的四条线。</p>
+  <div class="risk">
+    <div class="r"><b>合规边界</b><p>营养建议仅作一般健康管理参考，明确标注"不能替代医生或营养师的个体化诊疗"，避免疾病治疗类表述。</p></div>
+    <div class="r"><b>数据准确性</b><p>公开数据集的营养值存在误差，必须标注来源与置信区间，绝不以"精确数字"误导用户做极端饮食决策。</p></div>
+    <div class="r"><b>定位纪律</b><p>不要因为竞品有就去复制下单、社区、真人教练。每加一个功能，都要问是否强化"点餐前决策 + 本地 + 零门槛"。</p></div>
+    <div class="r"><b>趋势验证</b><p>本报告中部分准确率数据来自第三方评测与厂商宣称，口径不一；进入具体实现前应对候选模型做自有样本实测。</p></div>
+  </div>
+</section>
+
+<footer>
+  食Fit 竞品分析与开发方向 · 调研日期 2026-11-21 · 基于公开资料整理，数据以各产品官方页面为准
+</footer>
+
+</div>
+</body>
+</html>

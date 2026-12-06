@@ -1,0 +1,19 @@
+{
+  "inputSize": 128,
+  "mean": [
+    0.52011104,
+    0.44459117,
+    0.30962785
+  ],
+  "std": [
+    0.25595631,
+    0.25862494,
+    0.26925405
+  ],
+  "centerCrop": 500,
+  "numClasses": 58,
+  "modelSource": "finetuned highfreq",
+  "top1": 0.6893,
+  "top5": 0.9109,
+  "note": "输入需先centerCrop到500再resize到128; 通道顺序RGB; 归一化用数据集mean/std"
+}

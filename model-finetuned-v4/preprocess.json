@@ -1,0 +1,18 @@
+{
+  "inputSize": 128,
+  "mean": [
+    0.52011104,
+    0.44459117,
+    0.30962785
+  ],
+  "std": [
+    0.25595631,
+    0.25862494,
+    0.26925405
+  ],
+  "centerCrop": 0,
+  "numClasses": 59,
+  "modelSource": "finetuned highfreq (unfrozen backbone)",
+  "top1": 0.2306,
+  "note": "输入 resize 到 inputSize 后 RGB→NCHW，用数据集 mean/std 归一化；微调训练未使用 CenterCrop，故 centerCrop=0，勿沿用 208 类正式模型的 500"
+}

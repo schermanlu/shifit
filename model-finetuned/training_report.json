@@ -1,0 +1,10 @@
+{
+  "mode": "finetune",
+  "samples": 944,
+  "classes": 58,
+  "best_val_acc": 0.2113,
+  "frozen_backbone": true,
+  "img_size": 128,
+  "quantized": true,
+  "note": "944张/58类(含下厨房259张), 冻结主干12轮; val_acc峰值21.13%@epoch11"
+}

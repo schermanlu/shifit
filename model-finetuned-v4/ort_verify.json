@@ -1,0 +1,7 @@
+{
+  "val_samples": 503,
+  "accuracy": {
+    "dish-classifier.onnx": 0.2306,
+    "dish-classifier-int8.onnx": 0.2306
+  }
+}

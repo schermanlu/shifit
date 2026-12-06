@@ -10,7 +10,36 @@ Thumbs.db
 build/
 *.class
 *.dex
-
-# Python 缓存
 __pycache__/
 *.pyc
+
+# 训练图片数据集（体积大，不同步 GitHub；采集脚本已含，可复现）
+dish-images/
+dish-images-all/
+dish-images-dianping/
+dish-images-finetune/
+dish-images-social/
+dish-images-tail/
+dish-images-train-v3/
+dish-images-train-v4/
+
+# 历史交付包 / 源码归档 / 旧 APK（体积大且可重新生成）
+食Fit-完整交付包-*/
+食Fit-完整交付包-*.zip
+食Fit-完整交付包-*-清单.txt
+食Fit-源码-v*.tar.gz
+食Fit-智能外卖推荐-源码v*.zip
+食Fit-v*.apk
+食Fit-v*-APK.zip
+食Fit-菜品图片采集与训练包/
+食Fit-菜品图片采集与训练包.zip
+食Fit-高频菜训练样本-*.tar.gz
+食Fit-在线版/
+
+# 采集/训练日志（过程产物）
+*-collect.log
+*-collect-*.log
+model-finetuned*-train.log
+
+# 会话工具目录
+.codebuddy/

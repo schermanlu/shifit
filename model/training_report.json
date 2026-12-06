@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/schermanlu/ChineseFoodNet-Resnet50",
+  "model": "WideResNet(8,8,0.0) trained on ChineseFoodNet 208 classes",
+  "classes": 208,
+  "input_size": 128,
+  "val_top1": 0.6893,
+  "val_top5": 0.9109,
+  "onnx_size_mb": 0.06,
+  "method": "直接使用仓库已训练模型导出ONNX, 无需20G数据集"
+}

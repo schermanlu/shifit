@@ -1,0 +1,176 @@
+{
+  "mode": "finetune-v2",
+  "samples": 944,
+  "classes": 58,
+  "best_val_acc": 0.3028,
+  "frozen_backbone": false,
+  "unfreeze_blocks": 2,
+  "unfrozen_layers": [
+    "f4",
+    "f3",
+    "f5(BN)"
+  ],
+  "backbone_lr": 0.0001,
+  "head_lr": 0.001,
+  "scheduler": "cosine",
+  "strong_aug": true,
+  "label_smoothing": 0.05,
+  "seed": 42,
+  "epochs_planned": 30,
+  "epochs_run": 30,
+  "img_size": 128,
+  "quantized": true,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 4.2155,
+      "val_acc": 0.0352
+    },
+    {
+      "epoch": 2,
+      "loss": 3.9067,
+      "val_acc": 0.0775
+    },
+    {
+      "epoch": 3,
+      "loss": 3.6997,
+      "val_acc": 0.1338
+    },
+    {
+      "epoch": 4,
+      "loss": 3.5334,
+      "val_acc": 0.1127
+    },
+    {
+      "epoch": 5,
+      "loss": 3.3945,
+      "val_acc": 0.162
+    },
+    {
+      "epoch": 6,
+      "loss": 3.2511,
+      "val_acc": 0.162
+    },
+    {
+      "epoch": 7,
+      "loss": 3.1261,
+      "val_acc": 0.1549
+    },
+    {
+      "epoch": 8,
+      "loss": 3.1014,
+      "val_acc": 0.2113
+    },
+    {
+      "epoch": 9,
+      "loss": 3.0213,
+      "val_acc": 0.1972
+    },
+    {
+      "epoch": 10,
+      "loss": 2.8768,
+      "val_acc": 0.2183
+    },
+    {
+      "epoch": 11,
+      "loss": 2.8558,
+      "val_acc": 0.2606
+    },
+    {
+      "epoch": 12,
+      "loss": 2.7698,
+      "val_acc": 0.2113
+    },
+    {
+      "epoch": 13,
+      "loss": 2.6832,
+      "val_acc": 0.2113
+    },
+    {
+      "epoch": 14,
+      "loss": 2.6158,
+      "val_acc": 0.2817
+    },
+    {
+      "epoch": 15,
+      "loss": 2.5529,
+      "val_acc": 0.2676
+    },
+    {
+      "epoch": 16,
+      "loss": 2.49,
+      "val_acc": 0.2606
+    },
+    {
+      "epoch": 17,
+      "loss": 2.3487,
+      "val_acc": 0.2606
+    },
+    {
+      "epoch": 18,
+      "loss": 2.3933,
+      "val_acc": 0.2746
+    },
+    {
+      "epoch": 19,
+      "loss": 2.3263,
+      "val_acc": 0.2887
+    },
+    {
+      "epoch": 20,
+      "loss": 2.2646,
+      "val_acc": 0.2606
+    },
+    {
+      "epoch": 21,
+      "loss": 2.186,
+      "val_acc": 0.3028
+    },
+    {
+      "epoch": 22,
+      "loss": 2.1135,
+      "val_acc": 0.2887
+    },
+    {
+      "epoch": 23,
+      "loss": 2.0989,
+      "val_acc": 0.2887
+    },
+    {
+      "epoch": 24,
+      "loss": 2.0514,
+      "val_acc": 0.3028
+    },
+    {
+      "epoch": 25,
+      "loss": 2.0399,
+      "val_acc": 0.2817
+    },
+    {
+      "epoch": 26,
+      "loss": 1.9856,
+      "val_acc": 0.2958
+    },
+    {
+      "epoch": 27,
+      "loss": 2.0181,
+      "val_acc": 0.2746
+    },
+    {
+      "epoch": 28,
+      "loss": 1.9903,
+      "val_acc": 0.2817
+    },
+    {
+      "epoch": 29,
+      "loss": 1.9859,
+      "val_acc": 0.2817
+    },
+    {
+      "epoch": 30,
+      "loss": 1.9819,
+      "val_acc": 0.2817
+    }
+  ],
+  "note": "944张/58类, 解冻后2层训练30轮; val_acc峰值30.28%"
+}
